@@ -1,5 +1,5 @@
 ## Open from a terminal 
-to open `Neovim` from terminal you can make a simple `shell` script, make sure you script has executable flag and placed somewhere in you `$PATH`
+to open `Neovim` from terminal you can make a simple `shell` script, make sure your script has executable flag and placed somewhere in your `$PATH`
 
 ```bash
 #!/bin/sh
@@ -33,6 +33,7 @@ tell application "Neovim"
   end if
 end tell
 ```
+
 If you want to open `Neovim` from `Terminal` in a full screen mode, you can place previous applescript  in a file (for instance `~/bind/full_screen_neovim.applescript`) and write your script like so:
 
 ```bash 
